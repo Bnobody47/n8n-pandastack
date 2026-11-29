@@ -1,0 +1,12 @@
+{
+  "name": "n8n-pandastack",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Self-hosted n8n on PandaStack",
+  "scripts": {
+    "start": "n8n start"
+  },
+  "dependencies": {
+    "n8n": "latest"
+  }
+}
